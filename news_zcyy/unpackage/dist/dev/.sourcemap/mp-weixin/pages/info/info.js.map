@@ -1,0 +1,1 @@
+{"version":3,"file":"info.js","sources":["E:/HBuilderX.4.76.2025082103/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvaW5mby9pbmZvLnZ1ZQ"],"sourcesContent":["import MiniProgramPage from 'D:/Code/Yidong/期中/news_zcyy/pages/info/info.vue'\nwx.createPage(MiniProgramPage)"],"names":["MiniProgramPage"],"mappings":";;AACA,GAAG,WAAWA,KAAe,eAAA;"}
